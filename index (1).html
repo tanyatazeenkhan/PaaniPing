@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PaaniPing | Know when the water comes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <strong>PaaniPing</strong>
+    <div>
+      <a href="#questions">Story</a>
+      <a href="#model">3-I</a>
+      <a href="#types">Innovation</a>
+      <a href="#money">Business</a>
+      <a href="#waitlist">Join</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>PaaniPing</h1>
+    <p>Never miss your lane's water turn again.</p>
+    <a class="button" href="#waitlist">Join the waitlist</a>
+  </header>
+
+  <main>
+    <section id="questions">
+      <h2>How? Why? What?</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>How do families know the water has arrived?</h3>
+          <p>Often someone has to keep checking the tap or pump, or wait for a neighbour to say so.</p>
+        </article>
+        <article class="card">
+          <h3>Why do they still miss it?</h3>
+          <p>Supply can start at irregular hours, when people are asleep, busy or away.</p>
+        </article>
+        <article class="card">
+          <h3>What if one person could tell the whole lane?</h3>
+          <p>One "lane captain" sends a single message, and every member gets an alert to switch on the pump.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="model">
+      <h2>The 3-I Model</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Idea</h3>
+          <p>A lane-by-lane water alert service that needs no sensors and no new app. It works on WhatsApp and SMS.</p>
+        </article>
+        <article class="card">
+          <h3>Implementation</h3>
+          <ol>
+            <li>Recruit one lane captain.</li>
+            <li>Sign up about 30 households.</li>
+            <li>Captain sends "ON" when water arrives.</li>
+            <li>Run an 8-week pilot and record results.</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>Impact</h3>
+          <p class="metric">50% fewer</p>
+          <p>missed water turns per household. This is our pilot target, measured by comparing 2 weeks before launch with the last 2 weeks of the pilot.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="types">
+      <h2>Four Types of Innovation</h2>
+      <div class="tabs" role="tablist" aria-label="Innovation types">
+        <button role="tab" id="tab-inc" aria-controls="panel-inc" aria-selected="false" tabindex="-1">Incremental</button>
+        <button role="tab" id="tab-rad" aria-controls="panel-rad" aria-selected="false" tabindex="-1">Radical</button>
+        <button role="tab" id="tab-dis" aria-controls="panel-dis" aria-selected="false" tabindex="-1">Disruptive</button>
+        <button role="tab" id="tab-arc" aria-controls="panel-arc" aria-selected="true">Architectural ★</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-inc" aria-labelledby="tab-inc" hidden>
+        <p><b>Incremental:</b> small improvements to an existing product, such as a louder pump alarm.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-rad" aria-labelledby="tab-rad" hidden>
+        <p><b>Radical:</b> a major technological breakthrough, such as a cheap device that makes drinking water from air at city scale.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-dis" aria-labelledby="tab-dis" hidden>
+        <p><b>Disruptive:</b> a simpler, cheaper offer that starts with overlooked users and later overtakes established players.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-arc" aria-labelledby="tab-arc">
+        <p><b>Architectural:</b> existing parts connected in a new way.</p>
+        <p class="ours"><b>PaaniPing belongs here.</b> Phones, WhatsApp, SMS, neighbours and water pumps already exist. What is new is how we link them: one observation becomes an alert for the whole lane.</p>
+      </div>
+    </section>
+
+    <section id="founder">
+      <h2>Founder Profile</h2>
+      <div class="card profile">
+        <div class="avatar" aria-hidden="true">YN</div>
+        <div>
+          <h3>[Your Name], Founder</h3>
+          <p><b>I act as an entrepreneur.</b> I am starting a new venture outside any existing organisation, taking the risk of testing it, and looking for the people and money to grow it.</p>
+          <p>An intrapreneur would build this inside an employer, and a manager would mainly run a service that already works.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="money">
+      <h2>How We Earn Money</h2>
+      <div class="flow">
+        <div class="box">30 households<span>pay Rs 100 each per month</span></div>
+        <div class="arrow" aria-hidden="true">→</div>
+        <div class="box main">PaaniPing<span>collects Rs 3,000 per lane</span></div>
+        <div class="arrow" aria-hidden="true">→</div>
+        <div class="split">
+          <div class="box">Lane captain<span>Rs 600</span></div>
+          <div class="box">Messaging and running<span>Rs 900</span></div>
+          <div class="box profit">Left for PaaniPing<span>Rs 1,500</span></div>
+        </div>
+      </div>
+      <p class="note">Monthly figures per lane. These are planning assumptions to be tested in the pilot.</p>
+    </section>
+
+    <section id="waitlist">
+      <h2>Join the Waitlist</h2>
+      <form id="form" novalidate>
+        <label for="name">Full name</label>
+        <input id="name" name="name" autocomplete="name">
+        <small id="name-error" aria-live="polite"></small>
+
+        <label for="phone">Mobile number</label>
+        <input id="phone" name="phone" type="tel" placeholder="03001234567" autocomplete="tel">
+        <small id="phone-error" aria-live="polite"></small>
+
+        <label for="email">Email (optional)</label>
+        <input id="email" name="email" type="email" autocomplete="email">
+        <small id="email-error" aria-live="polite"></small>
+
+        <label for="area">Area</label>
+        <input id="area" name="area" placeholder="e.g. Gulshan-e-Iqbal, Block 5">
+        <small id="area-error" aria-live="polite"></small>
+
+        <button class="button" type="submit">Join the waitlist</button>
+        <p id="success" role="status"></p>
+        <p class="note">Student demo: your details stay in this browser and are not sent anywhere.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>PaaniPing · Innovation &amp; Entrepreneurship, Assignment 1</footer>
+  <script src="script.js"></script>
+</body>
+</html>
