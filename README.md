@@ -8,8 +8,6 @@ A One-page investor pitch for Innovation & Entrepreneurship, Assignment 1.
 **Made by:**
 | Tanya Tanzeen Khan | 
 
-**Course Instructor:** Professor Syed Ali Masood
-
 ## Problem and solution
 Water supply can arrive at irregular hours, so households miss it. A lane captain
 sends one message when it starts, and members get a WhatsApp or SMS alert.
